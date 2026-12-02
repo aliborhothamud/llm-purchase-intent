@@ -1,0 +1,378 @@
+{
+ "nome": "Exemplo fictício: assinatura de café especial (preço e cobrança)",
+ "saida": "saida",
+ "semente": 20261202,
+ "n": 100,
+ "modelo_llm": "sonnet",
+ "paralelo": 8,
+ "base": "mensal_5990",
+ "descricao_produto": "Torra Viva (marca fictícia) é uma assinatura de café especial: todo mês chega em casa um pacote de 250 g de café torrado há menos de 7 dias, de um produtor diferente do Brasil, em grão ou moído para o seu método (coado, prensa francesa, espresso). Vem com um cartão sobre a fazenda e o perfil de sabor. Dá para pular um mês ou cancelar pelo app a qualquer momento, e o frete é grátis. No supermercado, um café especial de 250 g custa de R$ 35 a R$ 60.",
+ "atributos": {
+  "idade": [
+   [
+    "22-29",
+    35
+   ],
+   [
+    "30-39",
+    35
+   ],
+   [
+    "40-55",
+    30
+   ]
+  ],
+  "genero": [
+   [
+    "mulher",
+    50
+   ],
+   [
+    "homem",
+    50
+   ]
+  ],
+  "ocupacao": {
+   "depende_de": "idade",
+   "opcoes": {
+    "22-29": [
+     [
+      "analista em empresa",
+      35
+     ],
+     [
+      "estudante de pós-graduação",
+      15
+     ],
+     [
+      "profissional autônomo",
+      25
+     ],
+     [
+      "trabalha no comércio",
+      25
+     ]
+    ],
+    "30-39": [
+     [
+      "coordenador em empresa",
+      35
+     ],
+     [
+      "profissional liberal",
+      30
+     ],
+     [
+      "pequeno empresário",
+      20
+     ],
+     [
+      "professor",
+      15
+     ]
+    ],
+    "40-55": [
+     [
+      "gerente em empresa",
+      35
+     ],
+     [
+      "profissional liberal",
+      25
+     ],
+     [
+      "servidor público",
+      25
+     ],
+     [
+      "empresário",
+      15
+     ]
+    ]
+   }
+  },
+  "renda pessoal": {
+   "depende_de": "ocupacao",
+   "opcoes": {
+    "analista em empresa": [
+     [
+      "até R$ 4.000 por mês",
+      15
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      50
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      30
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      5
+     ]
+    ],
+    "estudante de pós-graduação": [
+     [
+      "até R$ 4.000 por mês",
+      55
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      35
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      10
+     ]
+    ],
+    "profissional autônomo": [
+     [
+      "até R$ 4.000 por mês",
+      15
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      50
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      30
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      5
+     ]
+    ],
+    "trabalha no comércio": [
+     [
+      "até R$ 4.000 por mês",
+      55
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      35
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      10
+     ]
+    ],
+    "coordenador em empresa": [
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      20
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      50
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      30
+     ]
+    ],
+    "profissional liberal": [
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      20
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      50
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      30
+     ]
+    ],
+    "pequeno empresário": [
+     [
+      "até R$ 4.000 por mês",
+      15
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      50
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      30
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      5
+     ]
+    ],
+    "professor": [
+     [
+      "até R$ 4.000 por mês",
+      15
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      50
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      30
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      5
+     ]
+    ],
+    "gerente em empresa": [
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      20
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      50
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      30
+     ]
+    ],
+    "servidor público": [
+     [
+      "até R$ 4.000 por mês",
+      15
+     ],
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      50
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      30
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      5
+     ]
+    ],
+    "empresário": [
+     [
+      "de R$ 4.000 a R$ 8.000 por mês",
+      20
+     ],
+     [
+      "de R$ 8.000 a R$ 15.000 por mês",
+      50
+     ],
+     [
+      "mais de R$ 15.000 por mês",
+      30
+     ]
+    ]
+   }
+  },
+  "cidade": [
+   [
+    "São Paulo",
+    25
+   ],
+   [
+    "Rio de Janeiro",
+    12
+   ],
+   [
+    "Belo Horizonte",
+    10
+   ],
+   [
+    "Curitiba",
+    10
+   ],
+   [
+    "Porto Alegre",
+    8
+   ],
+   [
+    "Brasília",
+    10
+   ],
+   [
+    "Recife",
+    8
+   ],
+   [
+    "cidade média do interior",
+    17
+   ]
+  ],
+  "relacao com cafe": [
+   [
+    "toma café de supermercado e nunca comprou especial",
+    35
+   ],
+   [
+    "compra café especial de vez em quando",
+    35
+   ],
+   [
+    "já assinou um clube de café e cancelou",
+    15
+   ],
+   [
+    "tem moedor e prepara com método, é entusiasta",
+    15
+   ]
+  ],
+  "assinaturas": [
+   [
+    "não assina nada além de streaming",
+    40
+   ],
+   [
+    "assina 1 ou 2 serviços",
+    40
+   ],
+   [
+    "assina vários serviços e clubes",
+    20
+   ]
+  ],
+  "jeito": [
+   [
+    "controla cada gasto do mês",
+    30
+   ],
+   [
+    "gosta de experimentar coisas novas",
+    25
+   ],
+   [
+    "fiel a uma marca, muda pouco",
+    25
+   ],
+   [
+    "compra por impulso e se arrepende",
+    20
+   ]
+  ]
+ },
+ "conceitos": {
+  "mensal_5990": {
+   "rotulo": "Mensal a R$ 59,90",
+   "texto": "{produto} A assinatura custa R$ 59,90 por mês.",
+   "pergunta": "Qual a chance de você assinar a Torra Viva por R$ 59,90 por mês?",
+   "acao": "assinaria"
+  },
+  "mensal_4490": {
+   "rotulo": "Mensal a R$ 44,90",
+   "texto": "{produto} A assinatura custa R$ 44,90 por mês.",
+   "pergunta": "Qual a chance de você assinar a Torra Viva por R$ 44,90 por mês?",
+   "acao": "assinaria"
+  },
+  "trimestral_5990": {
+   "rotulo": "R$ 59,90/mês cobrado a cada 3 meses (R$ 179,70)",
+   "texto": "{produto} A assinatura custa R$ 59,90 por mês, cobrados a cada 3 meses (R$ 179,70 por trimestre); você recebe um pacote por mês.",
+   "pergunta": "Qual a chance de você assinar a Torra Viva no plano trimestral?",
+   "acao": "assinaria"
+  }
+ }
+}
